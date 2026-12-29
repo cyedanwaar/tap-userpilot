@@ -11,10 +11,13 @@ Userpilot does not expose list-users or list-companies GET endpoints. This tap r
 * `catalog`
 * `state`
 * `discover`
+* `start-date`
 * `about`
+* `activate-version`
 * `stream-maps`
 * `schema-flattening`
-* `activate-version`
+* `batch`
+* `structured-logging`
 
 ## Settings
 
@@ -41,9 +44,9 @@ A full list of supported settings and capabilities is available by running: `tap
 ## Installation
 
 ```bash
-pipx install .
+pipx install git+https://github.com/cyedanwaar/tap-userpilot.git
 # or
-uv tool install .
+uv tool install git+https://github.com/cyedanwaar/tap-userpilot.git
 ```
 
 Install from a local checkout:
